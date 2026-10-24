@@ -11,7 +11,7 @@ export default function Contacts() {
       <span className='contacts-title'>[Contatos]</span>
 
       <div className="contacts-container">
-        <a
+        {/* <a
           href="./curriculo.pdf"
           className="contacts-info"
           download="currículo.pdf"
@@ -28,7 +28,7 @@ export default function Contacts() {
           onClick={() => track('Click WhatsApp')}
         >
           WhatsApp: (62) 99841-8721
-        </a>
+        </a> */}
 
         <a
           href="mailto:ricardodevpro@gmail.com"
