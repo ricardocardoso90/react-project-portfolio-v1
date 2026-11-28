@@ -224,10 +224,27 @@
     flex-direction: column;
   }
 
+  .hero .avatar {
+    width: 120px;
+  }
+
   .hero .avatar-portrait,
   .hero .avatar .avatar-image {
     width: 120px;
     height: 120px;
+  }
+
+  .hero .avatar-title {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+  }
+
+  .hero .avatar-hat {
+    width: 64px;
+    height: 64px;
+    top: -26px;
   }
 
   .hero .description {
