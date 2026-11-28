@@ -1,6 +1,8 @@
 import "./styles.css";
 import { MapPin } from "lucide-react";
 
+// import { TbSleigh } from 'react-icons/tb';
+
 export default function Hero() {
   return (
     <section className="hero">
@@ -11,7 +13,8 @@ export default function Hero() {
           alt="Imagem do perfil"
         />
         <span className="avatar-title">
-          Hello World!
+          Hello World! 🎅
+          {/* <TbSleigh size={32} color="green" /> */}
         </span>
       </div>
 
