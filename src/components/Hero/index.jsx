@@ -23,6 +23,7 @@ export default function Hero() {
 
           <span className="avatar-title">
             Hello World!
+            <img src={SantaClausHat} alt="Gorro do Papai Noel" height={25} width={40} />
           </span>
         </div>
 
