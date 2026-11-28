@@ -14,7 +14,7 @@ export default function Hero() {
         />
         <span className="avatar-title">
           Hello World! 🎅
-          {/* <TbSleigh size={32} color="green" /> */}
+          <TbSleigh size={32} color="green" />
         </span>
       </div>
 
