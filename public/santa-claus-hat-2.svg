@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Corpo vermelho -->
+  <path
+    fill="#E52521"
+    d="M12 83 C18 49 43 19 77 12
+       C94 8 105 22 109 43
+       C112 59 114 72 122 77
+       C104 89 86 85 68 84
+       L12 83Z"
+  />
+
+  <!-- Borda branca -->
+  <path
+    fill="#FFFFFF"
+    d="M11 78
+       C30 73 53 76 75 77
+       C94 78 108 72 119 68
+       C127 74 124 84 115 89
+       C99 98 80 94 61 93
+       L26 94
+       C14 94 7 88 8 83
+       C8 80 9 79 11 78Z"
+  />
+
+  <!-- Pompom branco -->
+  <circle
+    cx="116"
+    cy="77"
+    r="12"
+    fill="#FFFFFF"
+  />
+</svg>

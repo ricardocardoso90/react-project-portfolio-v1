@@ -1,6 +1,6 @@
 import "./styles.css";
 import { MapPin } from "lucide-react";
-const SantaClausHat = "/santa-claus-hat.svg";
+const SantaClausHat = "/santa-claus-hat-2.svg";
 
 export default function Hero() {
   return (
@@ -12,8 +12,9 @@ export default function Hero() {
           alt="Imagem do perfil"
         />
         <span className="avatar-title">
-          Hello World! 🎅
-          <img src={SantaClausHat} alt="Chapéu de Papai Noel" width={28} height={32} />
+          Hello World! 
+          {/* 🎅 */}
+          <img src={SantaClausHat} alt="Chapéu de Papai Noel" width={25} height={32} />
         </span>
       </div>
 
