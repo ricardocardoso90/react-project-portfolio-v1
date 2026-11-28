@@ -15,7 +15,7 @@
       height: 150px;
     }
 
-    .avatar-portrait.christmas::before {
+    /* .avatar-portrait.christmas::before {
       content: "";
       position: absolute;
       inset: -7px;
@@ -44,7 +44,7 @@
         radial-gradient(ellipse 15px 7px at 34% 5%, #22c55e 0 72%, transparent 74%);
       filter: drop-shadow(0 3px 5px rgba(34, 197, 94, 0.28));
       z-index: 0;
-    }
+    } */
 
     .avatar-image {
       position: relative;
@@ -53,7 +53,7 @@
       height: 150px;
       border-radius: 50%;
       border: 2px solid #374151;
-      z-index: 1;
+      /* z-index: 1; */
     }
 
     .avatar-hat {
@@ -100,7 +100,7 @@
       font-size: 16px;
       color: #3b82f6;
       white-space: nowrap;
-      
+
       display: flex;
       align-items: center;
       justify-content: center;
@@ -235,13 +235,35 @@
     height: 120px;
   }
 
+  .hero .avatar .avatar-hat {
+    position: absolute;
+    width: 56px;
+    height: 56px;
+    top: -11px;
+    left: -8px;
+    transform: rotate(-12deg);
+    z-index: 3;
+    filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.35));
+  }
+
+  .hero .avatar .avatar-sparkle-one {
+    right: 8px;
+    top: 24px;
+  }
+
+  .hero .avatar .avatar-sparkle-two {
+    left: 8px;
+    bottom: 24px;
+    animation-delay: 0.9s;
+  }
+
   .hero .avatar-portrait.christmas::before {
     inset: -5px;
     transform: scale(0.8);
     transform-origin: center;
   }
 
-  .hero .avatar-title {
+  .hero .avatar-portrait.christmas .avatar-title {
     position: absolute;
     top: 135px;
     left: 50%;
