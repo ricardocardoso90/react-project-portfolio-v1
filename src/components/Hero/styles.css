@@ -226,6 +226,7 @@
 
   .hero .avatar {
     width: 120px;
+    height: 150px;
   }
 
   .hero .avatar-portrait,
@@ -234,11 +235,18 @@
     height: 120px;
   }
 
+  .hero .avatar-portrait.christmas::before {
+    inset: -5px;
+    transform: scale(0.8);
+    transform-origin: center;
+  }
+
   .hero .avatar-title {
-    position: relative;
-    top: auto;
-    left: auto;
-    transform: none;
+    position: absolute;
+    top: 135px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
   }
 
   .hero .avatar-hat {
