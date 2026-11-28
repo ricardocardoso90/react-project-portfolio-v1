@@ -6,16 +6,35 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="avatar">
-        <img
+        <div className="avatar-portrait christmas">
+          <img
+            className="avatar-image"
+            src="https://github.com/ricardocardoso90.png"
+            alt="Imagem do perfil"
+          />
+          <img
+            className="avatar-hat"
+            src={SantaClausHat}
+            alt=""
+            aria-hidden="true"
+          />
+          <span className="avatar-sparkle avatar-sparkle-one" aria-hidden="true">✦</span>
+          <span className="avatar-sparkle avatar-sparkle-two" aria-hidden="true">✦</span>
+
+          <span className="avatar-title">
+            Hello World!
+          </span>
+        </div>
+
+        {/* <img
           className="avatar-image"
           src="https://github.com/ricardocardoso90.png"
           alt="Imagem do perfil"
         />
         <span className="avatar-title">
-          Hello World! 
-          {/* 🎅 */}
-          <img src={SantaClausHat} alt="Chapéu de Papai Noel" width={25} height={32} />
-        </span>
+          Hello World!
+          <img src={SantaClausHat} alt="Gorro do Papai Noel" height={25} width={40} />
+        </span> */}
       </div>
 
       <div className="description">
