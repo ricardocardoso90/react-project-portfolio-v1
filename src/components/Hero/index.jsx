@@ -1,6 +1,6 @@
 import "./styles.css";
 import { MapPin } from "lucide-react";
-const SantaClausHat = "/santa-claus-hat-2.svg";
+const SantaClausHat = "/santa-claus-hat-3.svg";
 
 export default function Hero() {
   return (
