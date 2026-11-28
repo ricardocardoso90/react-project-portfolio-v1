@@ -1,6 +1,6 @@
 import "./styles.css";
 import { MapPin } from "lucide-react";
-// import { TbSleigh } from 'react-icons/tb';
+const SantaClausHat = "/santa-claus-hat.svg";
 
 export default function Hero() {
   return (
@@ -13,7 +13,7 @@ export default function Hero() {
         />
         <span className="avatar-title">
           Hello World! 🎅
-          {/* <TbSleigh size={32} color="green" /> */}
+          <img src={SantaClausHat} alt="Chapéu de Papai Noel" width={28} height={32} />
         </span>
       </div>
 
