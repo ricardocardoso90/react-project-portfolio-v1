@@ -28,9 +28,10 @@
       position: absolute;
       width: 56px;
       height: 56px;
-      top: -10px;
-      left: -8px;
-      transform: rotate(-12deg);
+      top: -25px;
+      left: 70px;
+      right: auto;
+      transform: rotate(10deg);
       z-index: 3;
       filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.35));
     }
@@ -206,9 +207,10 @@
           position: absolute;
           width: 46px;
           height: 46px;
-          top: -11px;
-          left: -8px;
-          transform: rotate(-12deg);
+          top: -18px;
+          left: 56px;
+          right: auto;
+          transform: rotate(10deg);
           z-index: 3;
           filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.35));
         }
@@ -238,12 +240,6 @@
     width: 100%;
     margin: 16px auto 0;
     font-size: 14px;
-  }
-
-  .hero .avatar-hat {
-    width: 64px;
-    height: 64px;
-    top: -26px;
   }
 
   .hero .description {
