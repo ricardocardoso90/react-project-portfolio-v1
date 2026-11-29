@@ -12,12 +12,12 @@ export default function Hero() {
             src="https://github.com/ricardocardoso90.png"
             alt="Imagem do perfil"
           />
-          <img
+          {/* <img
             className="avatar-hat"
             src={SantaClausHat}
             alt="Gorro do Papai Noel"
             aria-hidden="true"
-          />
+          /> */}
           {/* <span className="avatar-sparkle avatar-sparkle-one" aria-hidden="true">✦</span>
           <span className="avatar-sparkle avatar-sparkle-two" aria-hidden="true">✦</span> */}
 
